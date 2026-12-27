@@ -1,5 +1,5 @@
 {
-    "geode": ">=v6.1.0",
+    "geode": "v6.1.0",
     "version": "1.0.0",
     "id": "hesta.fps-change",
     "name": "FPS Unlocker",
