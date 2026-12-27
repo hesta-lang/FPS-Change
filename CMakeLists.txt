@@ -15,8 +15,6 @@ endif()
 
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
-if (ANDROID)
-    target_link_libraries(${PROJECT_NAME} EGL)
-endif()
+target_link_libraries(${PROJECT_NAME} EGL)
 
 setup_geode_mod(${PROJECT_NAME})
