@@ -1,4 +1,5 @@
 #include <Geode/Geode.hpp>
+#include <algorithm>
 #include <Geode/cocos/platform/CCApplication.h>
 
 using namespace geode::prelude;
