@@ -1,0 +1,33 @@
+{
+    "geode": ">=v6.1.0",
+    "version": "1.0.0",
+    "id": "hesta.fps-change",
+    "name": "FPS Unlocker",
+    "developer": "hesta-lang",
+    "description": "Raises Geometry Dash's requested frame rate on Android. Configure the target FPS in mod settings.",
+    "repository": "https://github.com/hesta-lang/FPS-Change",
+    "tags": [
+        "performance",
+        "utility"
+    ],
+    "platforms": [
+        "android32",
+        "android64"
+    ],
+    "settings": {
+        "enabled": {
+            "name": "Enable FPS Unlocker",
+            "description": "Apply the custom frame rate target.",
+            "type": "bool",
+            "default": true
+        },
+        "fps-limit": {
+            "name": "Target FPS",
+            "description": "Requested frame rate. The actual rate is limited by the device display and performance.",
+            "type": "int",
+            "default": 240,
+            "min": 60,
+            "max": 1000
+        }
+    }
+}
